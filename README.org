@@ -1,4 +1,4 @@
-* [[https://owncloud.gwdg.de/index.php/s/gBUs2jg5WA8g3lO][Classifying the Genomes of /E. coli/ Strains]]
+* [[https://evolbio.files.academiccloud.de/s/4LZJqFqPEBaS7Wy][Classifying the Genomes of /E. coli/ Strains]]
 This analysis is part of a forthcoming manuscript entitled
 /Classifying E. coli genomes into phylotaxa/.
 
